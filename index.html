@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazi Wali | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo mono">Kazi.Wali()</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="https://github.com/Ojogor" target="_blank"><i class="fab fa-github"></i></a>
+            <button id="theme-toggle"><i class="fas fa-sun"></i></button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="terminal-window fade-in">
+            <div class="terminal-header">
+                <div class="terminal-title">user@kazi-wali: ~/portfolio</div>
+                <div class="terminal-buttons">
+                    <div class="t-btn minimize"><i class="fas fa-minus"></i></div>
+                    <div class="t-btn maximize"><i class="far fa-square"></i></div>
+                    <div class="t-btn close"><i class="fas fa-times"></i></div>
+                </div>
+            </div>
+            <div class="terminal-body">
+                
+                <!-- Intro Section -->
+                <div class="command-line">
+                    <span class="prompt">user@kazi-wali:~$</span>
+                    <span class="command">./intro.sh</span>
+                </div>
+                <div class="output hero">
+                    <p class="mono">Hello, my name is</p>
+                    <h1>Kazi Anis Ibne Wali.</h1>
+                    <h2 class="typewriter-container">
+                        <span id="typing-text"></span><span class="cursor">_</span>
+                    </h2>
+                    
+                    <p class="bio-text">
+                        I specialize in Web design, Python, React and automation. I like to build solutions for real life problems.
+                        Currently optimizing workflows at <span style="color: var(--accent-color)">CPAWS NL</span> and studying CS at Memorial University.
+                    </p>
+                </div>
+
+                <!-- Experience Section -->
+                <div class="command-line">
+                    <span class="prompt">user@kazi-wali:~$</span>
+                    <span class="command">cat experience.txt</span>
+                </div>
+                <div class="output">
+                    <div class="grid">
+                        <div class="card">
+                            <h3>Software Engineer</h3>
+                            <span class="card-meta">CPAWS NL | Jul 2025 - Present</span>
+                            <p>Developed internal mobile apps for wildlife tracking and custom PHP tools for data visualization.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Web Contractor</h3>
+                            <span class="card-meta">SP Driving | May 2025</span>
+                            <p>Designed auditing tools using Google Apps Script and reduced manual reporting by 50%.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Section -->
+                <div class="command-line">
+                    <span class="prompt">user@kazi-wali:~$</span>
+                    <span class="command">ls -la ./projects</span>
+                </div>
+                <div class="output">
+                    <div class="grid project-grid">
+                        <!-- Project 1 -->
+                        <div class="card project-card" onclick="openModal('maplebuy')">
+                            <div class="project-preview">
+                                <div class="placeholder-img">
+                                    <i class="fas fa-image"></i>
+                                </div> 
+                            </div>
+                            <div class="project-info">
+                                <h3>MapleBuy</h3>
+                                <p>Browser extension to identify Canadian products.</p>
+                                <span class="click-hint">[Click to expand]</span>
+                            </div>
+                            <!-- Hidden details for modal -->
+                            <div id="maplebuy-details" class="hidden-details">
+                                <div class="modal-placeholder-img">
+                                    <span>[Project Screenshot Placeholder]</span>
+                                </div>
+                                <h3>MapleBuy - TechPrep Winner</h3>
+                                <p>A browser extension designed to help Canadians shop locally by identifying and filtering Canadian products on major e-commerce sites.</p>
+                                <ul>
+                                    <li>Won 1st Place at TechPrep Hackathon</li>
+                                    <li>Built with JavaScript, HTML, CSS</li>
+                                    <li>Uses Extension API for real-time DOM manipulation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 -->
+                        <div class="card project-card" onclick="openModal('nalliq')">
+                            <div class="project-preview">
+                                <div class="placeholder-img">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <h3>Nalliq</h3>
+                                <p>Non-profit food bank app.</p>
+                                <span class="click-hint">[Click to expand]</span>
+                            </div>
+                            <div id="nalliq-details" class="hidden-details">
+                                <div class="modal-placeholder-img">
+                                    <span>[Project Screenshot Placeholder]</span>
+                                </div>
+                                <h3>Nalliq App</h3>
+                                <p>A mobile application built for a non-profit food bank to streamline operations and improve community access to resources.</p>
+                                <ul>
+                                    <li>Built with Flutter & Dart</li>
+                                    <li>Cross-platform mobile support</li>
+                                    <li>Real-time inventory tracking</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 -->
+                        <div class="card project-card" onclick="openModal('ticketscript')">
+                            <div class="project-preview">
+                                <div class="placeholder-img">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <h3>TicketScript</h3>
+                                <p>Automated ticket generation system.</p>
+                                <span class="click-hint">[Click to expand]</span>
+                            </div>
+                            <div id="ticketscript-details" class="hidden-details">
+                                <div class="modal-placeholder-img">
+                                    <span>[Project Screenshot Placeholder]</span>
+                                </div>
+                                <h3>TicketScript Automation</h3>
+                                <p>An automation script that generated 1,200+ QR-coded tickets for an event, significantly reducing manual effort and errors.</p>
+                                <ul>
+                                    <li>Reduced manual errors by 95%</li>
+                                    <li>Integrates with Google API</li>
+                                    <li>Generates unique QR codes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Section -->
+                <div class="command-line">
+                    <span class="prompt">user@kazi-wali:~$</span>
+                    <span class="command">cat skills.json</span>
+                </div>
+                <div class="output">
+                    <div class="skills-container">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Automation</span>
+                        <span class="skill-tag">Web Design</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-title">project_details.exe</div>
+                <div class="terminal-buttons">
+                    <div class="t-btn minimize"><i class="fas fa-minus"></i></div>
+                    <div class="t-btn maximize"><i class="far fa-square"></i></div>
+                    <div class="t-btn close" onclick="closeModal()"><i class="fas fa-times"></i></div>
+                </div>
+            </div>
+            <div class="terminal-body" id="modal-body-content">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
